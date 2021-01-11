@@ -6,4 +6,5 @@
 
 - Safer releases
   - I want GitHub to be able to authenticate that the program that you're receiving, be it a `.deb` or a `.exe`, was built from the open-source code, that way, there's no doubt that the release files are safe.
+    - Possibly doable with the use of GPG keys
 
